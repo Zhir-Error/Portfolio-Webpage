@@ -242,5 +242,4 @@ Sulaymaniyah, Kurdistan Region, Iraq
 
 ---
 
-**Task 2 — Create a Portfolio Webpage**  
-Level 1 (Basic) · HTML5 · CSS3
+**Task:** Codveda Internship — Level 1 (Basic), Task  2 — Create a Portfolio Webpage
