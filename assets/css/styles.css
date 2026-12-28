@@ -1,9 +1,57 @@
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("../fonts/bodonimoda/BodoniModa.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("../fonts/bodonimoda/BodoniModa-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("../fonts/instrumentsans/InstrumentSans.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/ibmplexmono/IBMPlexMono-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../fonts/vazirmatn/Vazirmatn.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/ibmplexmono/IBMPlexMono-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   --blue: #163e9b;
   --ink: #1c2843;
   --red: #bd361a;
   --line: 1px solid #263f7647;
-  --serif: Georgia, "Times New Roman", serif;
+  --serif: "Bodoni Moda", Georgia, "Times New Roman", serif;
   scroll-behavior: smooth;
 }
 * { box-sizing: border-box; }
@@ -12,7 +60,7 @@ body {
   margin: auto;
   color: var(--ink);
   background: #fbfaf4;
-  font: 18px/1.5 Arial, sans-serif;
+  font: 18px/1.5 "Instrument Sans", Arial, sans-serif;
 }
 a { color: inherit; text-underline-offset: .24em; }
 a:hover, summary:hover, details[open] summary { color: var(--red); }
@@ -37,7 +85,7 @@ h1, h2, p, figure, dl, dd { margin: 0; }
   padding: clamp(54px, 5vw, 84px) 0;
 }
 .role, .heading span, dt, summary span:first-child {
-  font: bold 13px/1.4 "Courier New", monospace;
+  font: bold 13px/1.4 "IBM Plex Mono", monospace;
   letter-spacing: .06em;
   text-transform: uppercase;
 }
@@ -45,7 +93,7 @@ h1, h2, p, figure, dl, dd { margin: 0; }
 h1 {
   margin: .14em 0 .18em -.04em;
   color: var(--blue);
-  font: normal min(13.5vw, 219px)/.78 var(--serif);
+  font: normal min(12.6vw, 205px)/.91 var(--serif);
   letter-spacing: -.052em;
   animation: enter .6s ease-out;
 }
@@ -53,8 +101,9 @@ h1 i { margin-left: .24em; }
 .bio p:not(.role) { max-width: min(92%, 37ch); font-size: clamp(17px,1.36vw,22px); }
 .jump { display: inline-block; margin-top: 24px; font-weight: bold; color: var(--blue); }
 figure img { display: block; width: 100%; mix-blend-mode: multiply; }
-figcaption { justify-content: flex-end; gap: 14px; font: 14px 'Courier New', monospace; padding-top: 10px; }
-figcaption span { color: var(--blue); font: bold 22px Arial, sans-serif; }
+figcaption { justify-content: flex-end; gap: 14px; font: 14px "IBM Plex Mono", monospace; padding-top: 10px; }
+figcaption span, .postcard span:lang(ckb) { font-family: "Vazirmatn", sans-serif; }
+figcaption span { color: var(--blue); font-weight: 700; font-size: 22px; }
 .heading, .columns, footer { border-top: 1px solid var(--blue); padding: 34px 0; }
 .heading { align-items: baseline; }
 h2 { font: 400 clamp(42px,5vw,78px)/1 var(--serif); letter-spacing: -.058em; color: var(--blue); }
@@ -79,7 +128,7 @@ details[open] summary::after { content: "−"; }
 .columns p + p { margin-top: 16px; }
 dl { display: grid; grid-template-columns: auto 1fr; gap: 18px 28px; }
 dt { padding-top: 5px; color: var(--red); }
-footer h2 { font: bold 16px Arial, sans-serif; letter-spacing: 0; }
+footer h2 { font: bold 16px "Instrument Sans", Arial, sans-serif; letter-spacing: 0; }
 .email { font: italic min(7vw,110px)/1.6 var(--serif); letter-spacing: -.05em; text-decoration-thickness: 2px; text-underline-offset: .1em; }
 footer div { margin-top: 50px; }
 @keyframes enter {
@@ -97,7 +146,7 @@ footer div { margin-top: 50px; }
   nav:not(#map) { font-size: 14px; gap: 3.6vw; }
   .signature img { width: 46px; height: 40px; }
   .intro { display: block; padding: 36px 0; }
-  h1 { font-size: 30vw; margin: .2em 0 .28em; }
+  h1 { font-size: 28vw; margin: .2em 0 .28em; }
   .bio p:not(.role) { max-width: 38ch; }
   figure { margin-top: 25px; }
   figcaption { font-size: 12px; }
@@ -123,7 +172,7 @@ footer div { margin-top: 50px; }
     border: 0;
     background: #fbfaf4;
     color: var(--blue);
-    font: bold 15px Arial, sans-serif;
+    font: bold 15px "Instrument Sans", Arial, sans-serif;
     cursor: pointer;
     min-height: 44px;
   }
@@ -179,9 +228,9 @@ footer div { margin-top: 50px; }
   .stops a:nth-child(2) { animation-delay: .05s; }
   .stops a:nth-child(3) { animation-delay: .1s; }
   .stops a:nth-child(4) { animation-delay: .15s; }
-  .stops a::after { content: "↘"; margin-left: auto; font: 22px Arial, sans-serif; }
+  .stops a::after { content: "↘"; margin-left: auto; font: 22px "Instrument Sans", Arial, sans-serif; }
   .stops a[aria-current] { color: var(--red); text-decoration: none; }
-  .stops small, .postmark { font: bold 12px 'Courier New', monospace; letter-spacing: 0; }
+  .stops small, .postmark { font: bold 12px "IBM Plex Mono", monospace; letter-spacing: 0; }
   .postmark { display: flex; align-items: center; gap: 12px; padding: 17px 8px 9px; }
   .postmark i { flex: 1; border-top: 1px dashed; }
 }
@@ -192,3 +241,6 @@ footer div { margin-top: 50px; }
 @media (prefers-reduced-motion: reduce) {
   #map:popover-open, .stops a { animation: none; }
 }
+
+/* Keep fine strokes visible at display sizes. */
+h1, h2, .title, .email, .stops a { font-variation-settings: "opsz" 16; }

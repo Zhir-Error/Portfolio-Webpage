@@ -31,3 +31,7 @@ Zhir Araz Kamal · Codveda Technologies · Web Development
 Level 1, Task 2 — Create a Portfolio Webpage
 
 ![Mobile navigation](docs/menu.jpg)
+
+## Typography
+
+Bodoni Moda sets the display type, Instrument Sans handles body text and navigation, IBM Plex Mono labels the projects, and Vazirmatn renders the Sorani captions. The fonts are served locally from [assets/fonts](assets/fonts). Each family includes its SIL Open Font License from [Google Fonts](https://github.com/google/fonts/tree/main/ofl).
