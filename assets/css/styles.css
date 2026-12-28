@@ -26,8 +26,7 @@ header, nav, .heading, footer div, figcaption {
 }
 header { padding: 18px 0; border-bottom: 1px solid var(--blue); }
 header a, footer div a { text-decoration: none; }
-.signature { font: bold italic 42px/1 var(--serif); color: var(--blue); letter-spacing: -.12em; padding-right: 5px; }
-.signature span { color: var(--red); margin-left: .06em; }
+.signature img { display: block; width: 64px; height: 48px; object-fit: cover; }
 nav { gap: clamp(20px, 4vw, 70px); font-size: 16px; }
 nav a:last-child { color: var(--blue); text-decoration: underline; }
 h1, h2, p, figure, dl, dd { margin: 0; }
@@ -96,7 +95,7 @@ footer div { margin-top: 50px; }
 @media (max-width: 680px) {
   body { font-size: 16px; }
   nav { font-size: 14px; gap: 3.6vw; }
-  .signature { font-size: 31px; }
+  .signature img { width: 46px; height: 40px; }
   .intro { display: block; padding: 36px 0; }
   h1 { font-size: 30vw; margin: .2em 0 .28em; }
   .bio p:not(.role) { max-width: 38ch; }
