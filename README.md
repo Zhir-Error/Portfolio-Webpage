@@ -1,5 +1,15 @@
 # Task 2 — Create a Portfolio Webpage
 
+**Codveda Technologies · Web Development · Level 1, Task 2**  
+Intern: Zhir Araz Kamal
+
+## Quick walkthrough
+
+Use the navigation to jump to Projects. SignalForge opens on GitHub. HealthTrust is private, so the card explains its purpose without sending visitors to a restricted page.
+
+![Portfolio introduction](docs/preview.jpg)
+
+
 ## Project overview
 
 This project is a personal portfolio webpage created for **Level 1 (Basic), Task 2**.
@@ -53,7 +63,7 @@ The portfolio highlights two project repositories:
    Repository: https://github.com/Zhir-Error/SignalForge
 
 2. **HealthTrust** — a healthcare technology project concept exploring medical-record workflows, secure record handling, and predictive analytics.  
-   Repository: https://github.com/Zhir-Error/HealthTrust
+   The source is private. The portfolio describes the project without linking to a restricted page.
 
 Project descriptions are intentionally presented as work in progress or concepts. Refer to each repository for its current implementation status.
 
@@ -212,7 +222,7 @@ Before submitting or publishing the project, check the following:
 - [ ] The homepage opens without a missing-file error.
 - [ ] All navigation links move to the correct sections.
 - [ ] Introduction, About, Skills, Projects, and Contact sections are visible.
-- [ ] SignalForge and HealthTrust links open the correct GitHub repositories.
+- [ ] SignalForge opens on GitHub and HealthTrust is marked private.
 - [ ] The email link opens the default email application.
 - [ ] The favicon appears in the browser tab.
 - [ ] The layout works on desktop, tablet, and mobile screen widths.
@@ -233,7 +243,7 @@ Before submitting or publishing the project, check the following:
 
 ## 10. Author
 
-**Zheer Araz**  
+**Zhir Araz Kamal**  
 Full-Stack Web Developer  
 Sulaymaniyah, Kurdistan Region, Iraq
 
@@ -242,4 +252,4 @@ Sulaymaniyah, Kurdistan Region, Iraq
 
 ---
 
-**Task:** Codveda Internship — Level 1 (Basic), Task  2 — Create a Portfolio Webpage
+**Task:** Codveda Internship — Level 1 (Basic), Task 2 — Create a Portfolio Webpage
