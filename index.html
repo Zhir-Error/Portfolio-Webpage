@@ -7,16 +7,33 @@
   <meta name="description" content="Zheer Araz, an IT graduate of Sulaimani Polytechnic University and full-stack developer in Sulaymaniyah. Notes on building web applications, from multilingual layouts to PostgreSQL.">
   <link rel="icon" href="assets/images/favicon.svg">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/navigation.js" defer></script>
 </head>
 <body id="home">
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <a class="signature" href="#home" aria-label="Zheer Araz, home"><img src="assets/images/za.png" width="64" height="48" alt=""></a>
+    <button class="open-map" popovertarget="map" type="button">
+      Menu <span aria-hidden="true"></span>
+    </button>
     <nav aria-label="Main">
       <a href="#projects">Work</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
-      <a href="#contact">Contact ↓</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <nav id="map" popover aria-label="Mobile navigation">
+      <div class="postcard">
+        <button type="button" popovertarget="map" popovertargetaction="hide">Close ×</button>
+        <span lang="ckb" dir="rtl">سلێمانی</span>
+      </div>
+      <div class="stops">
+        <a href="#projects"><small>01</small>Work</a>
+        <a href="#about"><small>02</small>About</a>
+        <a href="#skills"><small>03</small>Skills</a>
+        <a href="#contact"><small>04</small>Contact</a>
+      </div>
+      <div class="postmark" aria-hidden="true">Zheer Araz <i></i> Sulaymaniyah</div>
     </nav>
   </header>
 
@@ -50,7 +67,7 @@
         <summary><span>02</span><span class="title">HealthTrust</span><span>Graduation project</span></summary>
         <div class="notes">
           <p>What happens to a patient’s history when they visit a different clinic? My graduation project explores a shared medical record for Kurdistan, including who can read it and how access is recorded.</p>
-          <p>React · Node.js · Solidity<br>Private repository</p>
+          <p>React · Node.js · Solidity<br><a href="https://github.com/Zhir-Error/HealthTrust">View source ↗</a></p>
         </div>
       </details>
       <details>

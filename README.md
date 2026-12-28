@@ -6,16 +6,18 @@ A single-page portfolio about building web applications in Sulaymaniyah, with a 
 
 ## Open the site
 
-Download the ZIP, extract it and open `index.html`. The stylesheet, illustration and favicon are local. There is no build step or JavaScript dependency.
+Download the ZIP, extract it and open `index.html`. The stylesheet, illustration and favicon are local. There is no build step. A small local script marks the selected section and closes the mobile menu after a choice. Without JavaScript, the standard links remain visible.
 
 ## Explore the work
 
 Select a project title or focus it with Tab and press Enter to open its notes. The expandable entries use native HTML `details` and `summary` elements.
 
 - SignalForge covers incident investigation.
-- HealthTrust describes a private graduation project.
+- HealthTrust describes a graduation project and links to its GitHub repository.
 - TaskFlow explains partial task updates.
 - Morrow shows how a print enquiry works with HTML and CSS.
+
+On phones, Menu opens a folding postcard with the Sulaymaniyah illustration. Choose a section, click outside or press Escape to close it.
 
 The navigation links to Work, About, Skills and Contact. The email link opens a draft in your mail app.
 
@@ -27,3 +29,5 @@ The introduction uses CSS Grid and stacks at 680px. The heading animation and sm
 
 Zhir Araz Kamal · Codveda Technologies · Web Development  
 Level 1, Task 2 — Create a Portfolio Webpage
+
+![Mobile navigation](docs/menu.jpg)
